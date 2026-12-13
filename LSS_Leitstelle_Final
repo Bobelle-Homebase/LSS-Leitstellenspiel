@@ -1,9 +1,11 @@
 // ==UserScript==
-// @name         LSS Leitstelle Final
+// @name         LSS_Leitstelle_Final
 // @namespace    Bobelle-LSS
-// @version      1.0.8
+// @version      1.0.9
 // @author       Design by Bobelle™
 // @description  Fahrzeugdashboard mit Bielefelder Serienkarten-Grafiken, farbigen Kacheln und FMS-Verfügbarkeit.
+// @downloadURL  https://raw.githubusercontent.com/Bobelle-Homebase/LSS-Leitstellenspiel/refs/heads/main/LSS_Leitstelle_Final
+// @updateURL    https://raw.githubusercontent.com/Bobelle-Homebase/LSS-Leitstellenspiel/refs/heads/main/LSS_Leitstelle_Final
 // @match        https://www.leitstellenspiel.de/*
 // @match        https://leitstellenspiel.de/*
 // @grant        none
